@@ -1,0 +1,29 @@
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
+
+# Local runtime data
+tmp/
+mysql-data/
+mysql-run/
+
+# Whisper / audio artifacts
+tmp/audio_chunks/
+
+# Logs
+*.log
